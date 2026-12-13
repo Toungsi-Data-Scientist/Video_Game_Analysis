@@ -66,6 +66,7 @@ The p-value obtained from the regression analysis was less than 0.05. Therefore,
 However, the correlation coefficient (r = 0.394) is less than 0.50, indicating that the relationship is weak. While higher critic scores tend to be associated with higher global sales, the strength of the relationship is relatively low.
 
 Furthermore, the R-squared value of 0.1558 indicates that only 15,58% of the variation in Log Global Sales is explained by Critic Score. This suggests that other factors, such as genre, platform, publisher, marketing, and franchise popularity, play a much larger role in determining video game log sales.
+
 CONCLUSION:The regression analysis revealed a statistically significant positive relationship between Critic Score and Log Global Sales. Although the relationship is weak (r = 0.394) and Critic Score explains only 15.58% of the variation in log sales, the effect remains economically meaningful(For example, for a game generating $50 million in log sales, 15% corresponds to $7.5 million, making the effect economically important despite the weak R² value.). In the video game industry, even small percentage increases in log sales can correspond to millions of dollars in additional revenue. Consequently, positive critic evaluations may contribute to higher profitability and influence future business and investment decisions for game publishers and developers.
 # ANOVA: Genre and Log Global Sales
 
